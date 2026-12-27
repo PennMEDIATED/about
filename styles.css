@@ -620,6 +620,18 @@ img { max-width: 100%; height: auto; display: block; }
   height: auto;
 }
 
+/* Text stand-in for a tile whose logo file isn't in assets/ yet. Same 213px
+   cap as the logos, so it occupies the same box as its neighbours. */
+.logo-tile__name {
+  width: min(100%, 213px);
+  font-family: var(--f-sans);
+  font-size: clamp(12px, 3.6vw, 20px);   /* 12px floor keeps it clear of the badge at 320px */
+  font-weight: 600;
+  line-height: var(--lh-heading);
+  text-align: center;
+  color: var(--c-dark);
+}
+
 /* Phone sizing for every logo section at once (schools, partners,
    centres all share this component).
 
